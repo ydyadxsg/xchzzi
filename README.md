@@ -10,6 +10,8 @@
   百宝箱[🗿模块合集](https://whatshub.top)
 
   软件库[软件库](https://doc.qianqian.club)
+
+  亿破姐[已破解](https://www.ypojie.com/)
   
   工业软件库[工业库](https://www.me83.com/)
          
