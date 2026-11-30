@@ -11,7 +11,7 @@
 
   软件库[软件库](https://doc.qianqian.club)
   
-  一次性邮箱[📮邮箱](https://tempmailpro.org/zh)
+  工业软件库[工业库](https://www.me83.com/)
          
   更好用的一次性[📮邮箱](https://mail.sunls.de/)
 
